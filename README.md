@@ -1,6 +1,6 @@
-# Fruit Slicer: Cut Fruit Game — Privacy Policy
+# Fruit Boss: Slice Fruit Game — Privacy Policy
 
-The privacy policy for the Android game **Fruit Slicer: Cut Fruit Game**
+The privacy policy for the Android game **Fruit Boss: Slice Fruit Game**
 (package `com.norkatanya.fruitslicer`), published through GitHub Pages:
 
 https://vaskovatk.github.io/fruit-slicer-privacy/
